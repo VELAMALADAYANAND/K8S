@@ -1,0 +1,49 @@
+DAY – 1
+
+1. 🔹 What is Kubernetes?
+Kubernetes (aka K8s) is an open-source container orchestration platform that:
+•	Automates deployment, scaling, and management of containerized applications.
+•	Ensures apps run reliably across clusters of servers.
+•	Provides self-healing (auto-restart, reschedule, replace pods).
+•	Load balances traffic to ensure high availability.
+👉 Think of it as the “Operating System for the cloud” that manages containers at scale.
+________________________________________
+
+2. 🔹 Why do we need Kubernetes?
+Without Kubernetes:
+•	You’d manually deploy containers using Docker.
+•	Scaling (more replicas) and healing (replacing crashed containers) would be manual.
+•	Load balancing & configuration management would be complex.
+With Kubernetes:
+✅ Automatic container scheduling
+✅ Self-healing (restart on failure)
+✅ Auto-scaling (based on CPU/memory)
+✅ Rolling updates & rollbacks
+✅ Service discovery & networking
+✅ Multi-cloud & hybrid support
+
+
+________________________________________
+
+
+3. 🔹 Containers vs Virtual Machines (VMs)
+Aspect	                    VMs 🖥️	                  Containers 📦
+Virtualization	            Full OS + Hypervisor	    Share host OS kernel
+Size          	            GBs (heavy)	              MBs (lightweight)
+Boot Time                  	Minutes	                  Seconds
+Isolation	                  Strong (separate OS)	    Process-level isolation
+Portability                	Less portable	            Highly portable
+Efficiency	                Resource heavy	          Very efficient
+👉 Containers are like lightweight VMs, but faster, smaller, and portable.
+
+________________________________________
+
+4. 🔹 Core Kubernetes Concepts
+•	Cluster → A group of nodes (machines) managed by Kubernetes.
+•	Node → A single machine (VM/physical) inside the cluster.
+o	Master Node → Manages cluster (API Server, Scheduler, etcd).
+o	Worker Node → Runs workloads (Pods).
+•	Pod → Smallest deployable unit in Kubernetes.
+o	Contains one or more containers.
+o	Each Pod has its own IP address.
+
